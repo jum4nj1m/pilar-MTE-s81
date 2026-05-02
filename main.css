@@ -1,0 +1,205 @@
+
+:root {
+    --luxe-green: #004733;
+    --luxe-gold: #d4af37;
+    --wood-brown: #6B4423;
+    --wood-light: #8B6F47;
+    --natural-cream: #F5F1E8;
+    --luxe-light-bg: #f8f9fa;
+    --text-dark: #333;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-dark);
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 1rem 2rem;
+}
+.navbar-brand {
+    color: var(--luxe-green) !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.nav-link {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    color: var(--text-dark) !important;
+    margin: 0 10px;
+}
+
+/* Hero Section */
+#hero {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url('https://images.pexels.com/photos/30907888/pexels-photo-30907888.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.hero-title {
+    font-size: 4rem;
+}
+.hero-title span {
+    font-style: italic;
+    color: var(--luxe-gold);
+}
+.btn-luxe-primary {
+    background-color: var(--luxe-green);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 0;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+.btn-luxe-outline {
+    border: 1px solid white;
+    color: white;
+    background: transparent;
+    padding: 12px 30px;
+    border-radius: 0;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+/* Featured Products */
+.section-padding {
+    padding: 80px 0;
+}
+.product-card {
+    border: none;
+    text-align: center;
+    transition: transform 0.3s;
+    position: relative;
+}
+.product-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: var(--wood-brown);
+    color: white;
+    padding: 5px 10px;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    z-index: 10;
+}
+.product-card img {
+    background-color: #f2f2f2;
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+    padding: 20px;
+}
+.product-title {
+    font-size: 1rem;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+.product-material {
+    color: var(--wood-brown);
+    font-size: 0.85rem;
+    font-style: italic;
+    margin-bottom: 5px;
+}
+.product-price {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/* About Craft Section */
+.about-craft {
+    background-color: var(--natural-cream);
+    padding: 80px 0;
+}
+.about-craft h2 {
+    font-size: 2.5rem;
+    color: var(--wood-brown);
+    margin-bottom: 30px;
+    font-style: italic;
+}
+.about-craft p {
+    font-size: 1rem;
+    color: var(--text-dark);
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+.about-craft img {
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Inner Circle CTA */
+.newsletter-section {
+    background-color: var(--luxe-green);
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+.newsletter-section h2 {
+    font-style: italic;
+    margin-bottom: 20px;
+}
+.newsletter-input {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    padding: 10px;
+    width: 300px;
+}
+.btn-gold {
+    background-color: var(--luxe-gold);
+    border: none;
+    color: var(--luxe-green);
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 0;
+}
+
+/* Footer */
+footer {
+    padding: 60px 0;
+    font-size: 0.9rem;
+    background-color: #fff;
+    border-top: 1px solid #eee;
+}
+.footer-heading {
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+    display: block;
+    color: var(--wood-brown);
+    letter-spacing: 1px;
+}
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+footer ul li {
+    margin-bottom: 10px;
+}
+footer ul li a {
+    text-decoration: none;
+    color: #666;
+    transition: color 0.3s;
+}
+footer ul li a:hover {
+    color: var(--wood-brown);
+}
+.footer-bottom {
+    color: #999;
+    font-size: 0.85rem;
+}
